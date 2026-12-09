@@ -1456,4 +1456,104 @@
    year = {2026}
 }
 
+@inproceedings{Galat2026,
+   abstract = {This paper describes our system for classifying psychological defense mechanisms in emotional support dialogues using the Defense Mechanism Rating Scales (DMRS), placing second (F1 0.406) among 64 teams. A central insight is that defense mechanisms are defined by what is absent: missing affect, blocked cognition, denied reality. We encode this as an affect-cognition integration spectrum in prompt-level clinical rules, which account for the largest single gain (+11.4pp F1). Our architecture is a multi-phase deliberative council of Gemini 2.5 agents where class-specific advocates rate evidence strength rather than voting, achieving F1 0.382 with no fine-tuning, a top-5 result on its own. We find, however, that the council is confidently wrong about minority classes: 59-80% of stable minority predictions are incorrect, driven by a systematic "L7 attractor" in which emotional content defaults to the majority class. A targeted override ensemble from three fine-tuned Qwen3.5 models applies 16 overrides (+2.4pp), selected by a structured multi-agent system (builder, critic, regression guard) that produced a larger F1 gain in one iteration than 8 prior attempts combined.},
+   author = {Dima Galat and Marian-Andrei Rizoiu},
+   city = {San Diego, California, USA},
+   editor = {Deepak Gupta and Dina Demner-Fushman},
+   booktitle = {Proceedings of the BioNLP 2026 (Shared Tasks)},
+   doi = {10.18653/v1/2026.bionlp-2.6},
+   month = {7},
+   pages = {38--46},
+   publisher = {Association for Computational Linguistics},
+   title = {UTS at PsyDefDetect: Multi-Agent Councils and Absence-Based Reasoning for Defense Mechanism Classification},
+   note = {Best Exploration Paper Award},
+   url = {https://aclanthology.org/2026.bionlp-2.6/},
+   url_Paper = {https://aclanthology.org/2026.bionlp-2.6.pdf},
+   year = {2026}
+}
+
+@inproceedings{Galat2026a,
+   abstract = {We describe our BioASQ Task 14B 2026 system. The work centres on two design decisions: how aggressively to re-retrieve when first-stage retrieval is weak, and how to combine multiple language-model answers. Retrieval unions two parallel pipelines, a hybrid first stage (dense BGE + BM25 + RRF, reaching R@200 = 99.3% on the BioASQ-13b historical archive) and an agent-driven pipeline that decomposes the question over PubMed, Europe PMC, and iCite, with a BGE cross-encoder quality gate flagging weakly-supported questions for selective re-retrieval. On Task 12B 2024 validation, a cost-pragmatic re-retrieval policy beats a skill-strict baseline significantly on list F1 and list precision, at about 12% lower re-retrieval cost. For Phase B answering we decompose multi-model ensemble lift into a selection component bounded by the per-question oracle and a fusion component that aggregators can exceed. On the Task 14B 2026 preliminary leaderboard our team places first on the combined-exact aggregate on three of the eight (phase x batch) leaderboards, wins four individual question-type cells, and takes first place on Phase B b3 ideal.},
+   author = {Dima Galat and Marian-Andrei Rizoiu},
+   city = {Jena, Germany},
+   editor = {Eva Sánchez Salido and Alberto Barrón-Cedeño and Alba García Seco de Herrera and Sean MacAvaney and Julia Maria Struß},
+   booktitle = {Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2026)},
+   month = {9},
+   pages = {257--278},
+   publisher = {CEUR-WS.org},
+   series = {CEUR Workshop Proceedings},
+   volume = {4283},
+   title = {Cost-Pragmatic Quality Gating and Selection-Fusion Multi-Model Combiners for BioASQ Phase A+/B},
+   url = {https://ceur-ws.org/Vol-4283/},
+   url_Paper = {https://ceur-ws.org/Vol-4283/paper15.pdf},
+   year = {2026}
+}
+
+@inproceedings{Galat2026b,
+   abstract = {CheckThat! 2026 Task 3 asks systems to generate fact-checking articles, graded by an unweighted mean of four sub-metrics (M4). Our UTS submission placed 2nd of 11 teams (M4 = 0.484). The shipped system is a deterministic stub drafter wrapped by two single-lever interventions: a domain-attribution cite frame (HostCite) and a shadow-validated anchor picker (ShadowVal) that use the Llama-3.2:1B large language model only as a per-cite validator, never as a body-prose generator. The stack lifts M4 by +0.027 over the stub on the WatClaimCheck validation split and follows two design rules our ablation matrix made unambiguous. Scorer conservatism: credit only tokens the references entail; templates pay, while LLM prose, reviewer names, and raw evidence all fail. Auxiliary anchor signals are miscalibrated against the Llama judge: every anchor proxy we tried (cross-encoder, length, lead position) picks anchors the judge rejects, so gate on the judge itself.},
+   author = {Dima Galat and Marian-Andrei Rizoiu},
+   city = {Jena, Germany},
+   editor = {Eva Sánchez Salido and Alberto Barrón-Cedeño and Alba García Seco de Herrera and Sean MacAvaney and Julia Maria Struß},
+   booktitle = {Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2026)},
+   month = {9},
+   pages = {984--997},
+   publisher = {CEUR-WS.org},
+   series = {CEUR Workshop Proceedings},
+   volume = {4283},
+   title = {UTS at CheckThat! 2026: Cite-Frame Engineering for Generated Fact-Checking Articles},
+   url = {https://ceur-ws.org/Vol-4283/},
+   url_Paper = {https://ceur-ws.org/Vol-4283/paper63.pdf},
+   year = {2026}
+}
+
+@inproceedings{Galat2026c,
+   abstract = {We investigate which language model evasion attacks survive state-of-the-art adversarial fine-tuning, developing strategies that sweep the top 5 positions on the ELOQUENT 2026 Voight-Kampff leaderboard. While adversarial fine-tuning trivially closes the 2025 winning evasion recipes, we uncover a fundamental asymmetry in detector vulnerability: pushing generated text out of the detector's training distribution reliably defeats adversarial detection, whereas pulling it into the distribution (e.g., mimicking human training data) fails completely. Exploiting this, we introduce two novel out-of-distribution attack families, cross-decade register attacks and modernist stream-of-consciousness form. Both strategies easily bypass adversarial closure, achieving up to about 50 times higher fool rates than previous methods while preserving naturalness. Furthermore, experiments show that the obvious deployer counter-measure (augmenting training data with period prose) fails to close the vulnerability. Our findings show that the tested detector families, including adversarially fine-tuned ones, exhibit persistent vulnerabilities under structural out-of-distribution shifts, a mechanism that directly powers our leading competition performance.},
+   author = {Dima Galat and Marian-Andrei Rizoiu},
+   city = {Jena, Germany},
+   editor = {Eva Sánchez Salido and Alberto Barrón-Cedeño and Alba García Seco de Herrera and Sean MacAvaney and Julia Maria Struß},
+   booktitle = {Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2026)},
+   month = {9},
+   pages = {1482--1493},
+   publisher = {CEUR-WS.org},
+   series = {CEUR Workshop Proceedings},
+   volume = {4283},
+   title = {UTS at ELOQUENT 2026 Voight-Kampff: Structural Shifts in AI Writing Bypass State-of-the-Art Detectors},
+   url = {https://ceur-ws.org/Vol-4283/},
+   url_Paper = {https://ceur-ws.org/Vol-4283/paper102.pdf},
+   year = {2026}
+}
+
+@inproceedings{Rizoiu2026,
+   abstract = {Political polarisation on structured discussion platforms such as Reddit differs fundamentally from that on broadcast platforms such as Twitter/X, yet most prior work targets the latter. We present an end-to-end framework for measuring and analysing polarisation dynamics, applied to the r/Brexit subreddit (871K submissions, November 2015 - February 2021). We construct r/Brexit, a crowd-annotated stance dataset of 5,024 labelled submissions (inter-annotator agreement kappa = 0.804), and train a domain-adapted BERT classifier. We introduce a continuous polarity metric that replaces discrete stance categories, revealing fine-grained opinion spectra across 27 politically-defined periods. Our analysis yields three findings: (a) future stance prediction is confounded by survivorship bias: who remains active is self-selected on engagement, not stance, biasing any longitudinal model toward a non-representative minority; (b) echo chambers are quantifiably dominant, with nearly 40% of interactions between like-minded users; (c) user current polarity is the dominant predictor of future polarity, with echo-chamber immersion as the secondary predictive signal. These findings reveal that Reddit's partisan core is entrenched by self-selection, not softened by cross-cutting exposure.},
+   author = {Marian-Andrei Rizoiu and Duy Khuu and Andrew Law and Christine Largeron},
+   city = {Naples, Italy},
+   booktitle = {Machine Learning and Knowledge Discovery in Databases. Research Track and Applied Data Science Track (ECML PKDD 2026)},
+   doi = {10.1007/978-3-032-37679-4_6},
+   isbn = {978-3-032-37679-4},
+   month = {10},
+   pages = {88--105},
+   publisher = {Springer Nature Switzerland},
+   title = {Brexit Means Brexit: Selection Bias, Echo Chambers, and Entrenched Opinion on Reddit},
+   url = {https://doi.org/10.1007/978-3-032-37679-4_6},
+   year = {2026}
+}
+
+@inproceedings{Fu2026,
+   abstract = {Moral language plays a central role in shaping online endorsement and the diffusion of information, yet existing moral foundation detection systems often suffer from poor cross-domain generalization, weak rationale grounding, and reliance on costly prompting-based large language models (LLMs). We introduce CHARM, a MAC- and Hate-speech-Aware Rationale-aligned Moral foundation detection framework built on a lightweight fine-tuned LLM, which integrates complementary moral grounding, rationale alignment, and polarity-aware hate speech signals to support more robust and faithful moral prediction. Unlike prior dictionary-, fine-tune-, or prompt-based detectors, which decouple computation from psychological theory, CHARM is built so that each component (MAC cross-attention, rationale alignment, and hate-speech modulation) operationalizes a distinct psychological construct. Using a 30% subsample of the MFTC, MFRC, and News training pools together with the richer supervision in MFTCXplain, CHARM improves AUC by up to 15.3% in-domain, surpasses the supervised baselines on every out-of-domain dataset in both AUC and F1, and offers a scalable, low-cost alternative to prompting-based LLM detectors. We further apply CHARM to large-scale COVID-19 discourse on Twitter and show that moral value alignment is strongly associated with online endorsement behavior. By making moral framing measurable at scale, CHARM offers a practical tool for studying the spread of morally charged misinformation.},
+   author = {Huixiang Fu and Marian-Andrei Rizoiu},
+   city = {Budapest, Hungary},
+   editor = {Hung-Yi Lee and Sunipa Dev and Junyi Jessy Li and Desmond Elliott},
+   booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)},
+   doi = {10.18653/2026.emnlp-main.912},
+   isbn = {979-8-89176-459-0},
+   month = {10},
+   pages = {21003--21025},
+   publisher = {Association for Computational Linguistics},
+   title = {Less Is Moral: A CHARMing Framework for Moral Foundations Detection in Endorsement Behaviour},
+   url = {https://aclanthology.org/2026.emnlp-main.912/},
+   url_Paper = {https://aclanthology.org/2026.emnlp-main.912.pdf},
+   year = {2026}
+}
+
 
